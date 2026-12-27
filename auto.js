@@ -2,15 +2,16 @@
 // Rien ne part avant l'accord (ok = 1). Chaque envoi remplace le précédent de la même personne : garder le plus grand envoi_no.
 (() => {
   const P = new URLSearchParams(location.search), DEST = window.DEST || '/submission/essai';   // sans DEST : récepteur local
-  const code = (P.has('essai') ? 'ESSAI-' : '') + crypto.randomUUID().slice(0, 13), PALIERS = [13, 16, 19, 22, 24];
-  const CLE = P.has('essai') ? 'navigateur_essai' : 'navigateur';
-  const navigateur = garder => {                             // même code à chaque visite depuis ce navigateur ; créé après l'accord, effacé si l'accord est retiré
+  const PALIERS = [13, 16, 19, 22, 24], CLE = P.has('essai') ? 'navigateur_essai' : 'navigateur';
+  const tirer = () => (P.has('essai') ? 'ESSAI-' : '') + crypto.randomUUID().slice(0, 13);
+  let code = '', navigateur = '';
+  const nommer = () => {                                     // au premier envoi, donc après l'accord : code gardé dans ce navigateur + numéro de la tentative
     try {
-      if (!garder) return localStorage.removeItem(CLE), '';
-      if (!localStorage[CLE]) localStorage[CLE] = (P.has('essai') ? 'ESSAI-' : '') + crypto.randomUUID().slice(0, 13);
-      return localStorage[CLE];
-    } catch { return ''; }                                   // stockage bloqué (navigation privée) : code vide
+      navigateur = localStorage[CLE] ||= tirer();
+      code = navigateur + '-' + (localStorage[CLE + '_n'] = +(localStorage[CLE + '_n'] || 0) + 1);
+    } catch { navigateur = ''; code = tirer(); }             // stockage bloqué (navigation privée) : nom unique, sans lien entre les visites
   };
+  const oublier = () => { navigateur = ''; try { localStorage.removeItem(CLE); localStorage.removeItem(CLE + '_n'); } catch {} };   // accord retiré
   let no = 0, dernier = '', envoye = false, fini = false, palier = 0;
   const lire = () => new DOMParser().parseFromString(form.getDataStr({ irrelevant: false }), 'text/xml');
   const mettre = (d, n, v) => { const e = d.querySelector(n); if (e) e.textContent = v; };
@@ -21,7 +22,8 @@
     if (!ok) { if (!envoye) return; q.forEach(e => e.textContent = ''); etat = 'retrait'; }   // accord retiré après un envoi
     const vu = etat + q.map(e => e.tagName + '=' + e.textContent).join('|'), cle = vu.replace(/^en_cours/, '');
     if (cle === dernier) return;
-    mettre(d, 'code_personne', code); mettre(d, 'code_navigateur', navigateur(ok)); mettre(d, 'envoi_no', no + 1); mettre(d, 'etat', etat);
+    if (!code) nommer(); if (!ok) oublier();
+    mettre(d, 'code_personne', code); mettre(d, 'code_navigateur', navigateur); mettre(d, 'envoi_no', no + 1); mettre(d, 'etat', etat);
     mettre(d, 'derniere_question', ok ? Math.max(0, ...q.map(e => +e.tagName.match(/\d+/)[0])) : '');
     mettre(d, 'instanceID', 'uuid:' + crypto.randomUUID());
     const f = new FormData();
