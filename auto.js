@@ -3,6 +3,14 @@
 (() => {
   const P = new URLSearchParams(location.search), DEST = window.DEST || '/submission/essai';   // sans DEST : récepteur local
   const code = (P.has('essai') ? 'ESSAI-' : '') + crypto.randomUUID().slice(0, 13), PALIERS = [13, 16, 19, 22, 24];
+  const CLE = P.has('essai') ? 'navigateur_essai' : 'navigateur';
+  const navigateur = garder => {                             // même code à chaque visite depuis ce navigateur ; créé après l'accord, effacé si l'accord est retiré
+    try {
+      if (!garder) return localStorage.removeItem(CLE), '';
+      if (!localStorage[CLE]) localStorage[CLE] = (P.has('essai') ? 'ESSAI-' : '') + crypto.randomUUID().slice(0, 13);
+      return localStorage[CLE];
+    } catch { return ''; }                                   // stockage bloqué (navigation privée) : code vide
+  };
   let no = 0, dernier = '', envoye = false, fini = false, palier = 0;
   const lire = () => new DOMParser().parseFromString(form.getDataStr({ irrelevant: false }), 'text/xml');
   const mettre = (d, n, v) => { const e = d.querySelector(n); if (e) e.textContent = v; };
@@ -13,7 +21,7 @@
     if (!ok) { if (!envoye) return; q.forEach(e => e.textContent = ''); etat = 'retrait'; }   // accord retiré après un envoi
     const vu = etat + q.map(e => e.tagName + '=' + e.textContent).join('|'), cle = vu.replace(/^en_cours/, '');
     if (cle === dernier) return;
-    mettre(d, 'code_personne', code); mettre(d, 'envoi_no', no + 1); mettre(d, 'etat', etat);
+    mettre(d, 'code_personne', code); mettre(d, 'code_navigateur', navigateur(ok)); mettre(d, 'envoi_no', no + 1); mettre(d, 'etat', etat);
     mettre(d, 'derniere_question', ok ? Math.max(0, ...q.map(e => +e.tagName.match(/\d+/)[0])) : '');
     mettre(d, 'instanceID', 'uuid:' + crypto.randomUUID());
     const f = new FormData();
