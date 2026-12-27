@@ -26,7 +26,8 @@
   addEventListener('pagehide', () => envoyer('en_cours'));
   document.addEventListener('pageflip', () => {              // au passage des étapes, au cas où le téléphone s'éteint
     if (!window.form) return;
-    const n = Math.max(0, ...reponses(lire()).map(e => +e.tagName.match(/\d+/)[0])), p = PALIERS.filter(x => n >= x).length;
+    const d = lire(); document.querySelector('#envoyer').style.display = d.querySelector('ok')?.textContent === '1' ? '' : 'none';   // rien à envoyer sans accord
+    const n = Math.max(0, ...reponses(d).map(e => +e.tagName.match(/\d+/)[0])), p = PALIERS.filter(x => n >= x).length;
     if (p > palier) { palier = p; envoyer('en_cours'); }
   });
   const bouton = document.querySelector('#envoyer'), etat = document.querySelector('#etat');
