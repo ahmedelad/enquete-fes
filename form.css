@@ -39,10 +39,10 @@ textarea {
 }
 
 a {
-  color: #ce4f07;
+  color: #3e75a6;
 }
 a:hover, a:focus {
-  color: #843304;
+  color: #264865;
 }
 a:focus {
   outline: thin dotted;
@@ -498,18 +498,18 @@ button {
 
 .btn-primary {
   color: white;
-  background-color: #ce4f07;
-  border-color: #b54606;
+  background-color: #3e75a6;
+  border-color: #325e85;
 }
 .btn-primary:hover, .btn-primary:focus, .btn-primary:active, .btn-primary.active {
   color: white;
-  background-color: #a74006;
-  border-color: #7a2f04;
+  background-color: #2f587d;
+  border-color: #22405a;
 }
 .open .btn-primary.dropdown-toggle {
   color: white;
-  background-color: #a74006;
-  border-color: #7a2f04;
+  background-color: #2f587d;
+  border-color: #22405a;
 }
 .btn-primary:active, .btn-primary.active {
   background-image: none;
@@ -518,11 +518,11 @@ button {
   background-image: none;
 }
 .btn-primary.disabled, .btn-primary.disabled:hover, .btn-primary.disabled:focus, .btn-primary.disabled:active, .btn-primary.disabled.active, .btn-primary[disabled], .btn-primary[disabled]:hover, .btn-primary[disabled]:focus, .btn-primary[disabled]:active, .btn-primary[disabled].active, fieldset[disabled] .btn-primary, fieldset[disabled] .btn-primary:hover, fieldset[disabled] .btn-primary:focus, fieldset[disabled] .btn-primary:active, fieldset[disabled] .btn-primary.active {
-  background-color: #ce4f07;
-  border-color: #b54606;
+  background-color: #3e75a6;
+  border-color: #325e85;
 }
 .btn-primary .badge {
-  color: #ce4f07;
+  color: #3e75a6;
   background-color: white;
 }
 
@@ -567,7 +567,7 @@ button {
 .or-group > h3 {
   padding: 5px 0 15px 0;
   word-wrap: break-word;
-  color: #ce4f07;
+  color: #3e75a6;
   text-align: center;
 }
 .or > h4,
@@ -575,7 +575,7 @@ button {
   text-align: inherit;
   margin-top: 9px;
   margin-bottom: 9px;
-  color: #ce4f07;
+  color: #3e75a6;
 }
 .or > h4 strong,
 .or-group > h4 strong {
@@ -653,7 +653,7 @@ button {
 
 .or-form-guidance.active {
   margin: 5px 0;
-  color: #ce4f07;
+  color: #3e75a6;
 }
 .or-form-guidance.active summary {
   color: #888888;
@@ -672,7 +672,7 @@ button {
 }
 
 .or-repeat {
-  background-color: #fef5ef;
+  background-color: #f2f7fa;
   margin: 0 0 3px 0;
   padding: 20px 10px 10px 10px;
   position: relative;
@@ -688,7 +688,7 @@ button {
   position: absolute;
   top: 7px;
   right: 10px;
-  color: #ce4f07;
+  color: #3e75a6;
 }
 .or-repeat .repeat-number + .or-group {
   border-top: none;
@@ -697,7 +697,7 @@ button {
   background-color: white;
 }
 .or-repeat .or-repeat .or-repeat {
-  background-color: #fef5ef;
+  background-color: #f2f7fa;
 }
 .or-repeat .or-repeat .or-repeat .or-repeat {
   background-color: white;
@@ -741,7 +741,7 @@ button {
   height: 0;
   border-left: 12px solid transparent;
   border-right: 12px solid transparent;
-  border-top: 12px solid #ce4f07;
+  border-top: 12px solid #3e75a6;
   border-bottom: 0;
   display: block;
   position: absolute;
@@ -756,7 +756,7 @@ button {
   height: 0;
   border-top: 12px solid transparent;
   border-bottom: 12px solid transparent;
-  border-left: 12px solid #ce4f07;
+  border-left: 12px solid #3e75a6;
   border-right: 0;
   left: -22px;
   right: -22px;
@@ -768,7 +768,7 @@ button {
 
 [dir=rtl] .or-group:not(.or-appearance-no-collapse).or-appearance-compact > h4::before {
   border-left: 0;
-  border-right: 12px solid #ce4f07;
+  border-right: 12px solid #3e75a6;
 }
 
 #stats + .or-group,
@@ -859,7 +859,7 @@ legend {
   margin: 0 8px 1px 10px;
 }
 .option-wrapper > label:hover:not(.filler) {
-  background-color: #fee5d6;
+  background-color: #e1ebf4;
 }
 .option-wrapper > label:before, .option-wrapper > label:after {
   content: " ";
@@ -902,7 +902,7 @@ legend {
   margin-left: 5px;
 }
 .touch .question.simple-select .option-wrapper > label:focus, .touch .question.simple-select .option-wrapper > label:hover, .touch .question.simple-select .option-wrapper > label:active {
-  background-color: #fee5d6;
+  background-color: #e1ebf4;
 }
 .touch input[type=text],
 .touch .print-input-text,
@@ -1030,7 +1030,7 @@ select {
   position: absolute;
   top: 10px;
   left: -10px;
-  color: #ce4f07;
+  color: #3e75a6;
 }
 
 legend .required {
@@ -1182,7 +1182,7 @@ legend .required {
   margin: 0;
 }
 .pages-toc__list li a:hover {
-  background: #fee5d6;
+  background: #e1ebf4;
 }
 .pages-toc__list li > details {
   margin-left: 18px;
@@ -1375,30 +1375,30 @@ legend .required {
 [type=range]::-webkit-slider-thumb {
   margin-top: -9.5px;
   box-sizing: border-box;
-  border: 1px solid #ce4f07;
+  border: 1px solid #3e75a6;
   width: 20px;
   height: 20px;
   border-radius: 50%;
-  background: #ce4f07;
+  background: #3e75a6;
   cursor: pointer;
 }
 [type=range]::-moz-range-thumb {
   box-sizing: border-box;
-  border: 1px solid #ce4f07;
+  border: 1px solid #3e75a6;
   width: 20px;
   height: 20px;
   border-radius: 50%;
-  background: #ce4f07;
+  background: #3e75a6;
   cursor: pointer;
 }
 [type=range]::-ms-thumb {
   margin-top: 0;
   box-sizing: border-box;
-  border: 1px solid #ce4f07;
+  border: 1px solid #3e75a6;
   width: 20px;
   height: 20px;
   border-radius: 50%;
-  background: #ce4f07;
+  background: #3e75a6;
   cursor: pointer;
 }
 [type=range]::-ms-tooltip {
@@ -4139,7 +4139,7 @@ table th[class*=col-] {
 .or-repeat .or-appearance-likert .option-wrapper > label:first-of-type .option-label::after, .or-repeat .or-appearance-likert .option-wrapper > label:last-of-type .option-label::after,
 .or-repeat .or-appearance-likert .option-wrapper > label input[type=radio],
 .or-repeat .or-appearance-likert .option-wrapper > label input[type=checkbox] {
-  background-color: #fef5ef;
+  background-color: #f2f7fa;
 }
 
 .or-columns-initialized .option-wrapper {
@@ -4226,7 +4226,7 @@ table th[class*=col-] {
 }
 .question.or-appearance-columns.or-appearance-no-buttons .option-wrapper > label input:not([disabled]):not([readonly]) ~ .active:hover,
 .question.or-appearance-columns-pack.or-appearance-no-buttons .option-wrapper > label input:not([disabled]):not([readonly]) ~ .active:hover {
-  border-color: #faa474;
+  border-color: #a5c2db;
 }
 .question.or-appearance-columns.or-appearance-no-buttons .option-wrapper > label input[disabled]:checked ~ .active, .question.or-appearance-columns.or-appearance-no-buttons .option-wrapper > label input[disabled]:checked ~ .active:hover, .question.or-appearance-columns.or-appearance-no-buttons .option-wrapper > label input[readonly]:checked ~ .active, .question.or-appearance-columns.or-appearance-no-buttons .option-wrapper > label input[readonly]:checked ~ .active:hover,
 .question.or-appearance-columns-pack.or-appearance-no-buttons .option-wrapper > label input[disabled]:checked ~ .active,
@@ -4238,7 +4238,7 @@ table th[class*=col-] {
 .question.or-appearance-columns.or-appearance-no-buttons .option-wrapper > label input:checked ~ .active, .question.or-appearance-columns.or-appearance-no-buttons .option-wrapper > label input:checked ~ .active:hover,
 .question.or-appearance-columns-pack.or-appearance-no-buttons .option-wrapper > label input:checked ~ .active,
 .question.or-appearance-columns-pack.or-appearance-no-buttons .option-wrapper > label input:checked ~ .active:hover {
-  border-color: #ce4f07;
+  border-color: #3e75a6;
 }
 .question.or-appearance-columns.or-appearance-no-buttons .option-wrapper > label input:focus ~ .active,
 .question.or-appearance-columns-pack.or-appearance-no-buttons .option-wrapper > label input:focus ~ .active {
@@ -4279,13 +4279,13 @@ table th[class*=col-] {
   z-index: -1;
 }
 .question.or-appearance-columns-1.or-appearance-no-buttons .option-wrapper > label input:not([disabled]):not([readonly]) ~ .active:hover {
-  border-color: #faa474;
+  border-color: #a5c2db;
 }
 .question.or-appearance-columns-1.or-appearance-no-buttons .option-wrapper > label input[disabled]:checked ~ .active, .question.or-appearance-columns-1.or-appearance-no-buttons .option-wrapper > label input[disabled]:checked ~ .active:hover, .question.or-appearance-columns-1.or-appearance-no-buttons .option-wrapper > label input[readonly]:checked ~ .active, .question.or-appearance-columns-1.or-appearance-no-buttons .option-wrapper > label input[readonly]:checked ~ .active:hover {
   border-color: #555555;
 }
 .question.or-appearance-columns-1.or-appearance-no-buttons .option-wrapper > label input:checked ~ .active, .question.or-appearance-columns-1.or-appearance-no-buttons .option-wrapper > label input:checked ~ .active:hover {
-  border-color: #ce4f07;
+  border-color: #3e75a6;
 }
 .question.or-appearance-columns-1.or-appearance-no-buttons .option-wrapper > label input:focus ~ .active {
   outline: 0;
@@ -4349,13 +4349,13 @@ table th[class*=col-] {
   z-index: -1;
 }
 .question.or-appearance-columns-2.or-appearance-no-buttons .option-wrapper > label input:not([disabled]):not([readonly]) ~ .active:hover {
-  border-color: #faa474;
+  border-color: #a5c2db;
 }
 .question.or-appearance-columns-2.or-appearance-no-buttons .option-wrapper > label input[disabled]:checked ~ .active, .question.or-appearance-columns-2.or-appearance-no-buttons .option-wrapper > label input[disabled]:checked ~ .active:hover, .question.or-appearance-columns-2.or-appearance-no-buttons .option-wrapper > label input[readonly]:checked ~ .active, .question.or-appearance-columns-2.or-appearance-no-buttons .option-wrapper > label input[readonly]:checked ~ .active:hover {
   border-color: #555555;
 }
 .question.or-appearance-columns-2.or-appearance-no-buttons .option-wrapper > label input:checked ~ .active, .question.or-appearance-columns-2.or-appearance-no-buttons .option-wrapper > label input:checked ~ .active:hover {
-  border-color: #ce4f07;
+  border-color: #3e75a6;
 }
 .question.or-appearance-columns-2.or-appearance-no-buttons .option-wrapper > label input:focus ~ .active {
   outline: 0;
@@ -4419,13 +4419,13 @@ table th[class*=col-] {
   z-index: -1;
 }
 .question.or-appearance-columns-3.or-appearance-no-buttons .option-wrapper > label input:not([disabled]):not([readonly]) ~ .active:hover {
-  border-color: #faa474;
+  border-color: #a5c2db;
 }
 .question.or-appearance-columns-3.or-appearance-no-buttons .option-wrapper > label input[disabled]:checked ~ .active, .question.or-appearance-columns-3.or-appearance-no-buttons .option-wrapper > label input[disabled]:checked ~ .active:hover, .question.or-appearance-columns-3.or-appearance-no-buttons .option-wrapper > label input[readonly]:checked ~ .active, .question.or-appearance-columns-3.or-appearance-no-buttons .option-wrapper > label input[readonly]:checked ~ .active:hover {
   border-color: #555555;
 }
 .question.or-appearance-columns-3.or-appearance-no-buttons .option-wrapper > label input:checked ~ .active, .question.or-appearance-columns-3.or-appearance-no-buttons .option-wrapper > label input:checked ~ .active:hover {
-  border-color: #ce4f07;
+  border-color: #3e75a6;
 }
 .question.or-appearance-columns-3.or-appearance-no-buttons .option-wrapper > label input:focus ~ .active {
   outline: 0;
@@ -4489,13 +4489,13 @@ table th[class*=col-] {
   z-index: -1;
 }
 .question.or-appearance-columns-4.or-appearance-no-buttons .option-wrapper > label input:not([disabled]):not([readonly]) ~ .active:hover {
-  border-color: #faa474;
+  border-color: #a5c2db;
 }
 .question.or-appearance-columns-4.or-appearance-no-buttons .option-wrapper > label input[disabled]:checked ~ .active, .question.or-appearance-columns-4.or-appearance-no-buttons .option-wrapper > label input[disabled]:checked ~ .active:hover, .question.or-appearance-columns-4.or-appearance-no-buttons .option-wrapper > label input[readonly]:checked ~ .active, .question.or-appearance-columns-4.or-appearance-no-buttons .option-wrapper > label input[readonly]:checked ~ .active:hover {
   border-color: #555555;
 }
 .question.or-appearance-columns-4.or-appearance-no-buttons .option-wrapper > label input:checked ~ .active, .question.or-appearance-columns-4.or-appearance-no-buttons .option-wrapper > label input:checked ~ .active:hover {
-  border-color: #ce4f07;
+  border-color: #3e75a6;
 }
 .question.or-appearance-columns-4.or-appearance-no-buttons .option-wrapper > label input:focus ~ .active {
   outline: 0;
@@ -4559,13 +4559,13 @@ table th[class*=col-] {
   z-index: -1;
 }
 .question.or-appearance-columns-5.or-appearance-no-buttons .option-wrapper > label input:not([disabled]):not([readonly]) ~ .active:hover {
-  border-color: #faa474;
+  border-color: #a5c2db;
 }
 .question.or-appearance-columns-5.or-appearance-no-buttons .option-wrapper > label input[disabled]:checked ~ .active, .question.or-appearance-columns-5.or-appearance-no-buttons .option-wrapper > label input[disabled]:checked ~ .active:hover, .question.or-appearance-columns-5.or-appearance-no-buttons .option-wrapper > label input[readonly]:checked ~ .active, .question.or-appearance-columns-5.or-appearance-no-buttons .option-wrapper > label input[readonly]:checked ~ .active:hover {
   border-color: #555555;
 }
 .question.or-appearance-columns-5.or-appearance-no-buttons .option-wrapper > label input:checked ~ .active, .question.or-appearance-columns-5.or-appearance-no-buttons .option-wrapper > label input:checked ~ .active:hover {
-  border-color: #ce4f07;
+  border-color: #3e75a6;
 }
 .question.or-appearance-columns-5.or-appearance-no-buttons .option-wrapper > label input:focus ~ .active {
   outline: 0;
@@ -4629,13 +4629,13 @@ table th[class*=col-] {
   z-index: -1;
 }
 .question.or-appearance-columns-6.or-appearance-no-buttons .option-wrapper > label input:not([disabled]):not([readonly]) ~ .active:hover {
-  border-color: #faa474;
+  border-color: #a5c2db;
 }
 .question.or-appearance-columns-6.or-appearance-no-buttons .option-wrapper > label input[disabled]:checked ~ .active, .question.or-appearance-columns-6.or-appearance-no-buttons .option-wrapper > label input[disabled]:checked ~ .active:hover, .question.or-appearance-columns-6.or-appearance-no-buttons .option-wrapper > label input[readonly]:checked ~ .active, .question.or-appearance-columns-6.or-appearance-no-buttons .option-wrapper > label input[readonly]:checked ~ .active:hover {
   border-color: #555555;
 }
 .question.or-appearance-columns-6.or-appearance-no-buttons .option-wrapper > label input:checked ~ .active, .question.or-appearance-columns-6.or-appearance-no-buttons .option-wrapper > label input:checked ~ .active:hover {
-  border-color: #ce4f07;
+  border-color: #3e75a6;
 }
 .question.or-appearance-columns-6.or-appearance-no-buttons .option-wrapper > label input:focus ~ .active {
   outline: 0;
@@ -4699,13 +4699,13 @@ table th[class*=col-] {
   z-index: -1;
 }
 .question.or-appearance-columns-7.or-appearance-no-buttons .option-wrapper > label input:not([disabled]):not([readonly]) ~ .active:hover {
-  border-color: #faa474;
+  border-color: #a5c2db;
 }
 .question.or-appearance-columns-7.or-appearance-no-buttons .option-wrapper > label input[disabled]:checked ~ .active, .question.or-appearance-columns-7.or-appearance-no-buttons .option-wrapper > label input[disabled]:checked ~ .active:hover, .question.or-appearance-columns-7.or-appearance-no-buttons .option-wrapper > label input[readonly]:checked ~ .active, .question.or-appearance-columns-7.or-appearance-no-buttons .option-wrapper > label input[readonly]:checked ~ .active:hover {
   border-color: #555555;
 }
 .question.or-appearance-columns-7.or-appearance-no-buttons .option-wrapper > label input:checked ~ .active, .question.or-appearance-columns-7.or-appearance-no-buttons .option-wrapper > label input:checked ~ .active:hover {
-  border-color: #ce4f07;
+  border-color: #3e75a6;
 }
 .question.or-appearance-columns-7.or-appearance-no-buttons .option-wrapper > label input:focus ~ .active {
   outline: 0;
@@ -4769,13 +4769,13 @@ table th[class*=col-] {
   z-index: -1;
 }
 .question.or-appearance-columns-8.or-appearance-no-buttons .option-wrapper > label input:not([disabled]):not([readonly]) ~ .active:hover {
-  border-color: #faa474;
+  border-color: #a5c2db;
 }
 .question.or-appearance-columns-8.or-appearance-no-buttons .option-wrapper > label input[disabled]:checked ~ .active, .question.or-appearance-columns-8.or-appearance-no-buttons .option-wrapper > label input[disabled]:checked ~ .active:hover, .question.or-appearance-columns-8.or-appearance-no-buttons .option-wrapper > label input[readonly]:checked ~ .active, .question.or-appearance-columns-8.or-appearance-no-buttons .option-wrapper > label input[readonly]:checked ~ .active:hover {
   border-color: #555555;
 }
 .question.or-appearance-columns-8.or-appearance-no-buttons .option-wrapper > label input:checked ~ .active, .question.or-appearance-columns-8.or-appearance-no-buttons .option-wrapper > label input:checked ~ .active:hover {
-  border-color: #ce4f07;
+  border-color: #3e75a6;
 }
 .question.or-appearance-columns-8.or-appearance-no-buttons .option-wrapper > label input:focus ~ .active {
   outline: 0;
@@ -4839,13 +4839,13 @@ table th[class*=col-] {
   z-index: -1;
 }
 .question.or-appearance-columns-9.or-appearance-no-buttons .option-wrapper > label input:not([disabled]):not([readonly]) ~ .active:hover {
-  border-color: #faa474;
+  border-color: #a5c2db;
 }
 .question.or-appearance-columns-9.or-appearance-no-buttons .option-wrapper > label input[disabled]:checked ~ .active, .question.or-appearance-columns-9.or-appearance-no-buttons .option-wrapper > label input[disabled]:checked ~ .active:hover, .question.or-appearance-columns-9.or-appearance-no-buttons .option-wrapper > label input[readonly]:checked ~ .active, .question.or-appearance-columns-9.or-appearance-no-buttons .option-wrapper > label input[readonly]:checked ~ .active:hover {
   border-color: #555555;
 }
 .question.or-appearance-columns-9.or-appearance-no-buttons .option-wrapper > label input:checked ~ .active, .question.or-appearance-columns-9.or-appearance-no-buttons .option-wrapper > label input:checked ~ .active:hover {
-  border-color: #ce4f07;
+  border-color: #3e75a6;
 }
 .question.or-appearance-columns-9.or-appearance-no-buttons .option-wrapper > label input:focus ~ .active {
   outline: 0;
@@ -4909,13 +4909,13 @@ table th[class*=col-] {
   z-index: -1;
 }
 .question.or-appearance-columns-10.or-appearance-no-buttons .option-wrapper > label input:not([disabled]):not([readonly]) ~ .active:hover {
-  border-color: #faa474;
+  border-color: #a5c2db;
 }
 .question.or-appearance-columns-10.or-appearance-no-buttons .option-wrapper > label input[disabled]:checked ~ .active, .question.or-appearance-columns-10.or-appearance-no-buttons .option-wrapper > label input[disabled]:checked ~ .active:hover, .question.or-appearance-columns-10.or-appearance-no-buttons .option-wrapper > label input[readonly]:checked ~ .active, .question.or-appearance-columns-10.or-appearance-no-buttons .option-wrapper > label input[readonly]:checked ~ .active:hover {
   border-color: #555555;
 }
 .question.or-appearance-columns-10.or-appearance-no-buttons .option-wrapper > label input:checked ~ .active, .question.or-appearance-columns-10.or-appearance-no-buttons .option-wrapper > label input:checked ~ .active:hover {
-  border-color: #ce4f07;
+  border-color: #3e75a6;
 }
 .question.or-appearance-columns-10.or-appearance-no-buttons .option-wrapper > label input:focus ~ .active {
   outline: 0;
@@ -4961,7 +4961,7 @@ table th[class*=col-] {
   max-height: 300px;
 }
 .or-big-image img {
-  border: 2px solid #ce4f07;
+  border: 2px solid #3e75a6;
   max-width: 100%;
 }
 .or-big-image.open {
@@ -5123,8 +5123,8 @@ table th[class*=col-] {
 .image-map svg path[id][or-selected],
 .image-map svg circle[id][or-selected],
 .image-map svg g[id][or-selected] {
-  fill: #ce4f07 !important;
-  stroke: #ce4f07 !important;
+  fill: #3e75a6 !important;
+  stroke: #3e75a6 !important;
 }
 .image-map__ui {
   height: 2em;
@@ -5134,7 +5134,7 @@ table th[class*=col-] {
 }
 .image-map__ui__tooltip {
   display: inline-block;
-  background: #fee5d6;
+  background: #e1ebf4;
   padding: 2px 8px;
   color: #555555;
   border-radius: 2px;
@@ -5242,7 +5242,7 @@ table th[class*=col-] {
   margin-top: 0;
   border-style: solid;
   background-color: transparent;
-  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%27-6%201%2053%2050%27%3E%200%203%20%3Cpath%20d%3D%27m25%2C1%206%2C17h18l-14%2C11%205%2C17-15-10-15%2C10%205-17-14-11h18z%27%20style%3D%27fill%3A%23ce4f07%27%20%2F%3E%200%204%20%3C%2Fsvg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%27-6%201%2053%2050%27%3E%200%203%20%3Cpath%20d%3D%27m25%2C1%206%2C17h18l-14%2C11%205%2C17-15-10-15%2C10%205-17-14-11h18z%27%20style%3D%27fill%3A%233e75a6%27%20%2F%3E%200%204%20%3C%2Fsvg%3E");
   background-size: 35px 25px;
   background-position: -3px;
   background-repeat: no-repeat;
@@ -5408,7 +5408,7 @@ table th[class*=col-] {
   color: white;
   text-decoration: none;
   outline: 0;
-  background-color: #ce4f07;
+  background-color: #3e75a6;
 }
 
 .dropdown-menu > .disabled > a, .dropdown-menu > .disabled > a:hover, .dropdown-menu > .disabled > a:focus {
@@ -5713,8 +5713,8 @@ fieldset[disabled] input[type=checkbox] {
   box-shadow: 0 0 0 1px #66afe9, 0 0 8px rgba(102, 175, 233, 0.6);
 }
 .question input[type=radio]:checked {
-  border-color: #f76411;
-  background-image: radial-gradient(4px, #f76411 0%, #f76411 99%, transparent 100%);
+  border-color: #5b8fbd;
+  background-image: radial-gradient(4px, #5b8fbd 0%, #5b8fbd 99%, transparent 100%);
 }
 .question input[type=radio]:checked:focus {
   outline: 0;
@@ -5747,8 +5747,8 @@ fieldset[disabled] input[type=checkbox] {
   box-shadow: 0 0 0 1px #66afe9, 0 0 8px rgba(102, 175, 233, 0.6);
 }
 .question input[type=checkbox]:checked {
-  border-color: #f76411;
-  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20stroke%3D%27%23f76411%27%20fill%3D%27%23f76411%27%20width%3D%2732%27%20height%3D%2732%27%20viewBox%3D%270%200%2032%2032%27%3E%3Cpath%20d%3D%27M25.1%2012.5l-3.4-3.3-8%208-2.9-3-3.4%203.4%206.3%206.3z%27%2F%3E%3C%2Fsvg%3E");
+  border-color: #5b8fbd;
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20stroke%3D%27%233e75a6%27%20fill%3D%27%233e75a6%27%20width%3D%2732%27%20height%3D%2732%27%20viewBox%3D%270%200%2032%2032%27%3E%3Cpath%20d%3D%27M25.1%2012.5l-3.4-3.3-8%208-2.9-3-3.4%203.4%206.3%206.3z%27%2F%3E%3C%2Fsvg%3E");
   background-size: 20px 20px;
   background-position: -3px;
 }
