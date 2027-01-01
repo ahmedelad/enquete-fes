@@ -3,7 +3,8 @@
 (() => {
   const P = new URLSearchParams(location.search), DEST = window.DEST || '/submission/essai';   // sans DEST : récepteur local
   const PALIERS = [13, 16, 19, 22, 24], CLE = P.has('essai') ? 'navigateur_essai' : 'navigateur';
-  const tirer = () => (P.has('essai') ? 'ESSAI-' : '') + crypto.randomUUID().slice(0, 13);
+  const CANAL = /^[a-z]{2,10}$/.test(P.get('c') || '') ? P.get('c') + '_' : '';   // ?c=univ : d'où vient le lien, le même pour tous ceux qui l'ont reçu par ce canal
+  const tirer = () => (P.has('essai') ? 'ESSAI-' : CANAL) + crypto.randomUUID().slice(0, 13);
   let code = '', navigateur = '';
   const nommer = () => {                                     // au premier envoi, donc après l'accord : code gardé dans ce navigateur + numéro de la tentative
     try {
